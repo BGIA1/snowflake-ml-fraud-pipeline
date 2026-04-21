@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Variables de entorno 
+.env
+
+# Archivos compilados de Python y caché
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos de modelos ML 
+*.joblib

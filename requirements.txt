@@ -1,0 +1,6 @@
+python-dotenv
+snowflake-snowpark-python
+pandas
+scikit-learn
+joblib
+cachetools
